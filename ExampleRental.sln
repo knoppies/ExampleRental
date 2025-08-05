@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExampleRental", "ExampleRental\ExampleRental.csproj", "{D59DF6B5-342E-434B-9036-DFDF03536FF3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B6AEC26F-D128-41BA-BCF3-1F20E60F9CD1}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestsAllTheWayDown", "TestsAllTheWayDown\TestsAllTheWayDown.csproj", "{A2D0CD9C-9E55-44FB-8AE8-DE0BAE05B3AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D59DF6B5-342E-434B-9036-DFDF03536FF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D59DF6B5-342E-434B-9036-DFDF03536FF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D59DF6B5-342E-434B-9036-DFDF03536FF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D59DF6B5-342E-434B-9036-DFDF03536FF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2D0CD9C-9E55-44FB-8AE8-DE0BAE05B3AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D0CD9C-9E55-44FB-8AE8-DE0BAE05B3AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D0CD9C-9E55-44FB-8AE8-DE0BAE05B3AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D0CD9C-9E55-44FB-8AE8-DE0BAE05B3AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

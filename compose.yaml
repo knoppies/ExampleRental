@@ -1,0 +1,6 @@
+﻿services:
+  examplerental:
+    image: examplerental
+    build:
+      context: .
+      dockerfile: ExampleRental/Dockerfile
